@@ -1,0 +1,14 @@
+# Secrets & runtime state
+.env
+state.json
+
+# Python virtual environment & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE / OS junk
+.vscode/
+.DS_Store
+Thumbs.db
