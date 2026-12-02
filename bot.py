@@ -175,7 +175,7 @@ class NorbiBot(commands.Bot):
         embed.set_thumbnail(url=f"attachment://{"juzek" if won_match else "norbi"}.png")
 
         embed.set_footer(text="team_norbi • wyjebka: +2 | frag: -1 | asysta: -0.5 | min 10pompkow")
-        return embed, discord.File("juzek.png", filename="juzek.png") if won_match else discord.File("norbi.png", filename="norbi.png")
+        return embed, discord.File("assets/juzek.png", filename="juzek.png") if won_match else discord.File("assets/norbi.png", filename="norbi.png")
 
     @tasks.loop(seconds=30)
     async def poll_matches(self) -> None:
