@@ -15,14 +15,9 @@ CHANNEL_ID = int(os.getenv("DISCORD_CHANNEL_ID", "0"))
 
 TARGET_NICKNAME = os.getenv("FACEIT_NICKNAME", "mruczekpln")
 TEAM_NORBI = {
-    "mruczekpln",
-    "Oponeczkaa",
-    "D0MI_NB",
-    "Jajcobek",
-    "Kikla",
-    "N3jcikX",
-    "voj0088",
-    "Goatinh0o"
+    name.strip().lower()
+    for name in os.getenv("TEAM_NORBI", "").split(",")
+    if name.strip()
 }
 
 FACEIT_BASE_URL = "https://open.faceit.com/data/v4"
